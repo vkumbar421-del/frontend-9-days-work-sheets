@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+</head>
+<body>
+<div style="display: flex;  justify-content: center; align-items: center; height: 100vh;">
+    <div>
+<div id="redid" style="height: 100px; width: 100px; background-color: red; border-radius: 50%; border:10px solid black;"></div> <br>
+
+<div  id="readyid" style="height: 100px; width: 100px; background-color: rgb(214, 137, 35); border-radius: 50%; border:10px solid black;"></div> <br>
+
+<div id="goid"  style="height: 100px; width: 100px; background-color: rgb(18, 230, 36); border-radius: 50%; border:10px solid black;"></div>
+
+</div>
+<div style="display: flex; flex-direction: column;  justify-content: space-between; height: 45vh; margin-top: 20px; margin-left: 50px;">
+<button onclick="stop()" style="padding: 5px 15px;  background-color: red; border-radius: 5px; font-size: large; ">stop</button>
+<button onclick="ready()" style="padding: 5px 15px; background-color: rgb(214, 137, 35); border-radius: 5px; font-size: large; ">ready</button>
+<button onclick="go()" style="padding: 5px 15px; background-color: rgb(18, 230, 36); border-radius: 5px; font-size: large; ">go</button>
+
+</div>
+
+</div>   
+
+<script>
+let red=document.getElementById("redid");
+let orange=document.getElementById("readyid");
+let green=document.getElementById("goid");
+
+
+function stop(){
+red.style.backgroundcolor="red";
+orange.style.backgroundcolor="grey";
+green.style.backgroundcolor="grey";
+}
+
+function ready(){
+red.style.backgroundcolor="grey";
+orange.style.backgroundcolor="rgb(214, 137, 35)";
+green.style.backgroundcolor="grey";
+}
+
+function go(){
+red.style.backgroundcolor="grey";
+orange.style.backgroundcolor="grey";
+green.style.backgroundcolor="rgb(18, 230, 36);";
+}
+
+
+</script>
+</body>
+</html>

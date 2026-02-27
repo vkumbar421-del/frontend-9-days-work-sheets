@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <style>
+.car{
+animation: cardesigns 1s ease-in-out infinite ;
+
+
+}
+@keyframes cardesigns {
+    0%{
+        transform:translate(0%);
+    
+}
+100%{
+    transform: translate(300%);
+    
+}
+}
+.downcar{
+animation: cardesign 1s ease-in-out infinite ;
+}
+
+@keyframes cardesign {
+     0%{
+        transform:translate(0%);
+    
+}
+100%{
+    transform: translate(300%,70%);
+}
+}
+
+.jumpcar{
+   animation: jumpcardesigns 1s ease-in-out infinite ; 
+}
+@keyframes jumpcardesigns {
+   0%{
+        transform:translate(0%);
+    
+}
+100%{
+    transform: translate(300%,-70%);
+}
+}
+
+ </style>   
+</head>
+<body>
+    <img id="carid" src="https://tse3.mm.bing.net/th/id/OIP.MfmIZU3M7UMXmkhc8OI-DwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="" style="height: 50%; width: 40%;" class="car">
+<div>
+<button onclick="normal()">normal</button>
+<button onclick="jumps()">jump</button>
+<button onclick="down()">down</button>
+
+</div>
+
+<script>
+let carelement=document.getElementById("carid");
+
+function normal(){
+carelement.classlist.add("car")
+carelement.classlist.remove("jumpcar")
+carelement.classlist.remove("downcar")
+}
+
+
+
+function jumps(){
+
+carelement.classlist.remove("car")
+carelement.classlist.add("jumpcar")
+carelement.classlist.remove("downcar")
+}
+
+function down(){
+     carelement.classlist.remove("car")
+carelement.classlist.remove("jumpcar")
+carelement.classlist.add("downcar")
+}
+</script>
+
+
+</body>
+</html>xc

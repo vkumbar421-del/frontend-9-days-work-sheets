@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+</head>
+<body>
+ <h1>counter project</h1> 
+ <div>
+<h1 id="countid" style="font-size: 100px; margin-left: 40%;">0</h1>
+<div>
+<button  onclick="increament()" style="padding: 5px;  margin-left: 30%; background-color: rgb(155, 233, 207); border-radius: 10px; ">increament</button>
+
+<button onclick="reset()" style="padding: 5px; background-color: rgb(165, 128, 235); border-radius: 10px;" >reset</button>
+
+<button onclick="decreament()" style="padding: 5px; background-color: rgb(211, 114, 130); border-radius: 10px;" >decreament</button>
+
+</div>
+
+</div>
+<script>
+let h1tag=document.getElementById("countid");
+console.log(h1tag)
+
+
+
+
+
+let count=0;
+function increament() {
+count=count+1;
+h1tag.textContent=count;
+}
+
+function decreament() {
+count=count-1;
+h1tag.textContent=count;
+
+}
+
+
+function reset() {
+count=0;
+h1tag.textContent=count;
+
+}
+
+
+</script>
+
+
+
+
+</body>
+</html>
